@@ -1,5 +1,3 @@
-# Calculus-of-Variations-Layer-Cake-Representation-
-MATLAB script demonstrating the layer cake representation of L^p integrals. Includes numerical comparison with direct integration, visualization of the distribution function m_f(t), integrand p·t^{p−1}·m_f(t), and a layered area plot illustrating the lemma concept.
 % Defining Functions and Parameters 
 
 % Prompt user to enter a function as a string
@@ -61,6 +59,6 @@ end
 plot(x, fx, 'k', 'LineWidth', 2) % plot f(x)
 xlabel('x')
 ylabel('f(x)')
-title('Layer Cake Visualization of f(x) = x')
+title('Layer Cake Visualization of f(x)')
 grid on
 hold off
